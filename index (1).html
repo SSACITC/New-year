@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy New Year, Warina</title>
+<meta name="claude:search" content="A clean pink animated New Year 2027 greeting page for Mehejabin Khan Mohima (Warina). Watch rockets and fireworks, see a countdown, open wishes and read a short letter.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<main>
+  <header>
+    <h1><span>Happy New Year</span><strong>Warina</strong></h1>
+    <p class="full">Mehejabin Khan Mohima</p>
+    <p id="count" aria-live="polite"></p>
+    <div class="row">
+      <button id="open"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Open your wish</span></button>
+      <button id="again" class="ghost"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg><span>12 tar show dekho</span></button>
+      <button id="sound" class="ghost" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zM16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg><span>Shobdo chalu</span></button>
+    </div>
+    <p id="wish" aria-live="polite"></p>
+  </header>
+  <section>
+    <h2>niche dekho tmr kisu photo jegulo amar kase silo 🫠😁</h2>
+    <div class="row">
+      <button id="yes"><span>Show</span></button>
+      <button id="no" class="ghost"><span>I don't want</span></button>
+    </div>
+    <p id="tease" aria-live="polite"></p>
+  </section>
+  <section>
+    <h2>Ekta gopon surprise</h2>
+    <p>Button ta chepe dhore rakho</p>
+    <button id="hold"><span>Dhore rakho</span></button>
+    <p id="secret" hidden>Ei bochorer shobcheye boro dua ta tomar jonno: tumi jemon acho, temon-i hashi-khushi theko. Akash-e takao, Warina.</p>
+  </section>
+  <section>
+    <h2>Tomar jonno ekta chithi</h2>
+    <p>Priyo Mohima,<br>Purono bochorer shob klanti pichone rekhe notun kore hasho. Jekhane jao, alo choriye dao. Nijer upor bishshash rekho, karon tumi parbe.</p>
+  </section>
+  <section>
+    <h2>Notun bochore tomar jonno</h2>
+    <ul>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-4.8-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6.200-8 11-8 11z"/></svg>Shustho shorir ar shanto mon</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.5-5-2-8-1.500v14c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500v-14c-3-.5-6 0-8 1.500zv14"/></svg>Porashona ar kaje shafollo</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Notun notun jaygay ghura</li>
+    </ul>
+  </section>
+</main>
+<dialog id="album" aria-label="Photo album">
+  <button id="close" class="ghost">Bondho koro</button>
+  <div id="reel" hidden></div>
+  <div id="grid" hidden></div>
+  <div id="view" hidden>
+    <img id="big" alt="Boro photo">
+    <p id="num"></p>
+    <div class="row"><button id="back" class="ghost">Album</button><button id="next">Next</button></div>
+  </div>
+</dialog>
+<script src="script.js"></script>
+<script src="gallery.js"></script>
+</body>
+</html>
